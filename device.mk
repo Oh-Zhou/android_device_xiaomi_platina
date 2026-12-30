@@ -26,7 +26,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 LOCAL_PATH := device/xiaomi/platina
 
 # fscrypt policy version
-TW_USE_FSCRYPT_POLICY := 1
+TW_USE_FSCRYPT_POLICY := 2
 
 # api level
 PRODUCT_SHIPPING_API_LEVEL := 27
