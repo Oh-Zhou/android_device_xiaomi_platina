@@ -35,6 +35,7 @@ on early-init
 on fs
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
+    symlink /dev/mmcblk0rpmb /dev/block/mmcblk0rpmb
     # DT2W
     write /proc/touchpanel/wake_gesture 1
 
