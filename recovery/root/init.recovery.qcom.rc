@@ -30,6 +30,7 @@ import /init.recovery.qcom_decrypt.rc
 
 on early-init
     start set_permissive
+    setprop prepdecrypt.setpatch true
 
 on fs
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
@@ -38,13 +39,7 @@ on fs
     write /proc/touchpanel/wake_gesture 1
 
 on boot
-    start qseecomd
-    exec u:r:recovery:s0 -- /system/bin/sleep 1s
-    start keymaster-3-0
-    start keymaster-3-0-qti
     start health-hal-2-1
-
-on boot
 
 
 
